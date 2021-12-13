@@ -55,7 +55,7 @@ containerd, and CRI-O
 
 ### It’s More Work Than You Think
 
-**Is the control plane highly available? **
+**Is the control plane highly available?**
 
 if any node goes down or becomes unresponsive, 
 - does your cluster still work? 
