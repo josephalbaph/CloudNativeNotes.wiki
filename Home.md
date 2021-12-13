@@ -99,5 +99,13 @@ size: 528
 docker container run -p 9999:8888 YOUR_DOCKER_ID/myhello
 ```
 ## Hello, Kubernetes
+### Running the Demo App
+```
+kubectl run demo --image=YOUR_DOCKER_ID/myhello --port=9999 --labels app=demo
+```
+```
+pod/demo created
+```
+
 
 
