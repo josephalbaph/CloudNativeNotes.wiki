@@ -1,4 +1,5 @@
 # Cloud Native With Kubernetes
+# Chapter 2. First Steps with Kubernetes
 ```
 docker version
 ```
@@ -106,6 +107,22 @@ kubectl run demo --image=YOUR_DOCKER_ID/myhello --port=9999 --labels app=demo
 ```
 pod/demo created
 ```
-
+```
+kubectl port-forward pod/demo 9999:8888
+```
+```
+Forwarding from 127.0.0.1:9999 -> 8888
+Forwarding from [::1]:9999 -> 8888
+```
+```
+http://localhost:9999/ 
+```
+```
+kubectl get pods --selector app=demo
+```
+### If the Container Doesn’t Start
+```
+kubectl delete pod demo
+```
 
 
