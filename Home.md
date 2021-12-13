@@ -65,4 +65,19 @@ ENTRYPOINT ["/bin/demo"]
 
 `docker container run -p HOST_PORT:CONTAINER_PORT ...`
 
+## Container Registries
+### Authenticating to the Registry
+```
+docker login
+```
+```
+Login with your Docker ID to push and pull images from Docker
+Hub. If you don't
+have a Docker ID, head over to https://hub.docker.com to create
+one.
+Username: YOUR_DOCKER_ID
+Password: YOUR_DOCKER_PASSWORD
+Login Succeeded
+```
+
 
