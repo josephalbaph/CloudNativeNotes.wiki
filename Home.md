@@ -1,22 +1,21 @@
 # Cloud Native With Kubernetes
-`docker version`
+```
+docker version
+```
+```
+sudo docker version
+sudo usermod -aG docker $USER && newgrp docker
+docker container run -p 9999:8888 --name hello cloudnatived/demo:hello
+http://localhost:9999/
 
-`sudo docker version`
-
-`sudo usermod -aG docker $USER && newgrp docker`
-
-`docker container run -p 9999:8888 --name hello cloudnatived/demo:hello`
-
-`http://localhost:9999/`
-
-`git version`
-
-`git clone https://github.com/cloudnativedevops/demo.git`
-
+git version
+git clone https://github.com/cloudnativedevops/demo.git
+```
 ### Looking at the Source Code
-`cd demo/hello`
-
-`ls`
+```
+cd demo/hello
+ls
+```
 
 Dockerfile README.md go.mod main.go
 
@@ -54,5 +53,16 @@ COPY --from=build /bin/demo /bin/demo
 ENTRYPOINT ["/bin/demo"]
 ```
 
+### Running docker image build
+
+`docker image build -t myhello .`
+
+### Naming Your Images.
+
+`docker container run -p 9999:8888 myhello`
+
+### Port Forwarding
+
+`docker container run -p HOST_PORT:CONTAINER_PORT ...`
 
 
