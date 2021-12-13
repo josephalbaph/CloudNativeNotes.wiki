@@ -57,40 +57,40 @@ containerd, and CRI-O
 
 **Is the control plane highly available?**
 
-if any node goes down or becomes unresponsive, 
-- does your cluster still work? 
-- Can you still deploy or update apps? 
-- Will your running applications still be fault-tolerant without the control plane? (See “High Availability”.)
-
 **Is your pool of worker nodes highly available? **
-That is, if an outage
-should take down several worker nodes, or even a whole cloud
-availability zone, will your workloads stop running? Will your
-cluster keep working? Will it be able to automatically provision
-new nodes to heal itself, or will it require manual intervention?
-Is your cluster set up securely? Do its internal components
-communicate using TLS encryption and trusted certificates? Do
-users and applications have minimal rights and permissions for
-cluster operations? Are container security defaults set properly? Do
-nodes have unnecessary access to control plane components? Is
-access to the underlying etcd database properly controlled and
-authenticated?
-Are all services in your cluster secure? If they’re accessible from
-the internet, are they properly authenticated and authorized? Is
-access to the cluster API strictly limited?
-Is your cluster conformant? Does it meet the standards for
-Kubernetes clusters defined by the Cloud Native Computing
-Foundation? (See “Conformance Checking” for details.)
-Are your cluster nodes fully config-managed, rather than being set
-up by imperative shell scripts and then left alone? The operating
-system and kernel on each node needs to be updated, have security
+
+**Is your cluster set up securely? **
+
+- Do its internal components communicate using TLS encryption and trusted certificates? 
+- Do users and applications have minimal rights and permissions for cluster operations? 
+- Are container security defaults set properly? 
+- Do nodes have unnecessary access to control plane components? 
+- Is access to the underlying etcd database properly controlled and authenticated?
+
+**Are all services in your cluster secure? **
+- If they’re accessible from the internet, are they properly authenticated and authorized? 
+- Is access to the cluster API strictly limited?
+
+**Is your cluster conformant? **
+- Does it meet the standards for Kubernetes clusters defined by the Cloud Native Computing Foundation? (See “Conformance Checking” for details.)
+- Are your cluster nodes fully config-managed, rather than being set up by imperative shell scripts and then left alone? 
+- The operating system and kernel on each node needs to be updated, have security
 patches applied, and so on.
-Is the data in your cluster properly backed up, including any
-persistent storage? What is your restore process? How often do you
-test restores?
-Once you have a working cluster, how do you maintain it over
-time? How do you provision new nodes? Roll out config changes
-to existing nodes? Roll out Kubernetes updates? Scale in response
-to demand? Enforce policies?
+
+**Is the data in your cluster properly backed up, including any persistent storage? **
+- What is your restore process? 
+- How often do you test restores?
+
+**Once you have a working cluster, **
+- how do you maintain it over time? 
+- How do you provision new nodes? 
+- Roll out config changes to existing nodes? 
+- Roll out Kubernetes updates? Scale in response to demand? 
+- Enforce policies?
+
+## Kubernetes Installers
+
+
+
 
 
