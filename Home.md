@@ -79,5 +79,25 @@ Username: YOUR_DOCKER_ID
 Password: YOUR_DOCKER_PASSWORD
 Login Succeeded
 ```
+### Naming and Pushing Your Image
+```
+docker image tag myhello YOUR_DOCKER_ID/myhello
+```
+```
+docker image push YOUR_DOCKER_ID/myhello
+```
+```
+The push refers to repository [docker.io/YOUR_DOCKER_ID/myhello]
+b2c591f16c33: Pushed
+latest: digest:
+sha256:7ac57776e2df70d62d7285124fbff039c9152d1bdfb36c75b5933057ce
+fe4fc7
+size: 528
+```
+### Running Your Image
+```
+docker container run -p 9999:8888 YOUR_DOCKER_ID/myhello
+```
+## Hello, Kubernetes
 
 
