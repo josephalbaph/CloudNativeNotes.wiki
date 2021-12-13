@@ -20,3 +20,18 @@
 
 Dockerfile README.md go.mod main.go
 
+**main.go**
+
+```
+package main
+import (
+ "fmt"
+ "log"
+ "net/http"
+)
+func handler(w http.ResponseWriter, r *http.Request) {
+ fmt.Fprintln(w, "Hello, 世界")
+}
+```
+
+
